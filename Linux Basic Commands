@@ -1,0 +1,94 @@
+# =========================
+# LINUX BASIC COMMANDS
+# =========================
+
+# -------- File & Directory Operations --------
+mkdir folder_name              # create a new directory
+rmdir folder_name              # remove an empty directory
+touch file.txt                 # create an empty file
+cp source dest                 # copy file/directory
+mv old_name new_name            # move or rename file/directory
+rm file.txt                    # delete a file
+rm -r folder_name               # delete directory recursively
+
+# -------- Listing Files --------
+ls                              # list files and directories
+ls -l                           # long listing (permissions, owner, size, date)
+ls -a                           # show hidden files
+ls -r                           # reverse alphabetical order
+ls -t                           # sort by last modified time
+ls -lrt                         # oldest first with details
+ls -R                           # recursive listing (subdirectories)
+.filename                       # files starting with dot are hidden
+
+# -------- Navigation --------
+pwd                             # show current working directory
+cd folder_name                  # go to specified directory
+cd ..                           # go one directory back
+cd ~                            # go to home directory
+/                               # root directory (top level)
+
+# -------- Admin / Superuser --------
+sudo command                    # run command with admin privileges
+sudo su                         # switch to root user (use carefully)
+
+# -------- Terminal Utilities --------
+clear                           # clear the terminal screen
+history                         # show previously executed commands
+echo "text"                     # print text to terminal
+printf "text"                   # print formatted text
+
+# -------- Permissions & Ownership --------
+chmod 777 file.txt              # change file permissions
+chmod u+x file.sh               # give execute permission to user
+chown user file.txt             # change file owner
+chgrp group file.txt            # change file group
+
+# -------- Process Management --------
+ps                              # show running processes
+ps -a                           # show processes linked to terminals
+top                             # real-time process & resource usage
+kill PID                        # terminate a process
+kill -9 PID                     # force kill a process
+
+# -------- System Information --------
+whoami                          # show current user
+uname -a                        # show system information
+date                            # show current date and time
+uptime                          # show system running time
+df -h                           # show disk usage
+du -h                           # show directory size
+free -h                         # show memory usage
+
+# -------- File Viewing --------
+cat file.txt                    # display file content
+less file.txt                   # view file page by page
+more file.txt                   # view file content
+head file.txt                   # show first 10 lines
+tail file.txt                   # show last 10 lines
+tail -f logfile.log             # live log monitoring
+
+# -------- Text Editors --------
+vim file.txt                    # open file in vim editor
+nano file.txt                   # open file in nano editor
+
+# -------- Networking Basics --------
+ip a                            # show IP address details
+ping google.com                 # check network connectivity
+curl url                        # fetch data from URL
+wget url                        # download file from internet
+
+# -------- Package Management (Ubuntu) --------
+apt update                      # update package list
+apt upgrade                     # upgrade installed packages
+apt install package_name        # install a package
+apt remove package_name         # remove a package
+
+# -------- Redirection & Pipes --------
+ls > file.txt                   # redirect output to file (overwrite)
+ls >> file.txt                  # append output to file
+cat file.txt | grep error       # pipe output to another command
+
+# -------- Imp Notes --------
+# Linux commands are case-sensitive
+# Avoid using sudo unless required
